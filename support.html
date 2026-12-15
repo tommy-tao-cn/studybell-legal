@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — StudyBell</title>
+<style>
+  :root{
+    --bg:#F7F4EC; --card:#FFFDF7; --ink:#2F3A33; --muted:#6B7A70;
+    --accent:#1F6B57; --line:#E4DFD3;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  main{max-width:720px; margin:0 auto; padding:56px 24px 80px}
+  a{color:var(--accent)}
+  .back{display:inline-block; margin-bottom:28px; font-size:14px; text-decoration:none}
+  h1{font-size:32px; line-height:1.25; margin:0 0 8px}
+  .meta{color:var(--muted); font-size:14px; margin:0 0 32px}
+  h2{font-size:19px; margin:36px 0 10px}
+  h3{font-size:16px; margin:24px 0 6px}
+  p{margin:0 0 12px}
+  ul{margin:0 0 14px; padding-left:22px}
+  ol{margin:0 0 14px; padding-left:22px}
+  li{margin-bottom:6px}
+  .contact{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:22px 24px; margin:0 0 32px;
+  }
+  .contact strong{display:block; margin-bottom:6px}
+  .contact a{font-size:18px; text-decoration:none}
+  .contact small{display:block; margin-top:8px; color:var(--muted)}
+  footer{margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="index.html">← StudyBell</a>
+  <h1>Support</h1>
+  <p class="meta">Help with setup, permissions, sessions, and Pro.</p>
+
+  <div class="contact">
+    <strong>Email us</strong>
+    <a href="mailto:hellofeedbackdesk@outlook.com">hellofeedbackdesk@outlook.com</a>
+    <small>We usually reply within 2 business days. Please include your device model, iOS version, and a short description of the issue.</small>
+  </div>
+
+  <h2>Getting started</h2>
+  <ol>
+    <li>Open StudyBell and create a Parent PIN. All setup lives behind this PIN.</li>
+    <li>Save your Recovery Kit when it is offered — it is the only way to reset a forgotten Parent PIN.</li>
+    <li>Allow Family Controls (Screen Time) access when iOS asks. This is required so your rules can be enforced.</li>
+    <li>Open Rules and choose which apps your child may use during study time. Optionally, allow or block specific websites in Safari.</li>
+    <li>From Home, start a session. A soft bell rings, everything outside the allowed list is shielded, and a notification rings again when time is up.</li>
+  </ol>
+
+  <h2>Common questions</h2>
+
+  <h3>Why does StudyBell ask for Family Controls permission?</h3>
+  <p>StudyBell enforces the rules you set using Apple’s Screen Time frameworks (Family Controls, Device Activity, and Managed Settings). The permission lets StudyBell shield apps outside your allowed list. Apple’s picker lets you select apps without revealing their names to StudyBell, and you can revoke the permission at any time in iOS Settings → Screen Time.</p>
+
+  <h3>How does a session end?</h3>
+  <p>When the session length runs out, a notification rings like an end-of-school bell. Time’s up can then be confirmed by a parent with the PIN, or restrictions release automatically at midnight the same day — you choose this behavior when starting a session. Ending a session early always requires the Parent PIN.</p>
+
+  <h3>My child forgot — how do I exit a session?</h3>
+  <p>Only a parent should. Exiting early, changing rules, and editing settings all require the Parent PIN. If you have forgotten the PIN, tap “Forgot PIN” on the PIN screen and follow the Recovery Code steps.</p>
+
+  <h3>What if I forget the Parent PIN?</h3>
+  <p>Use the Recovery Code from your Recovery Kit to reset it. StudyBell will show a notice in the app when the Recovery Code is used, so a parent can review it. Please store your Recovery Kit somewhere safe and offline — it cannot be re-issued if lost.</p>
+
+  <h3>I deleted and reinstalled the app, but it still asks for my PIN</h3>
+  <p>This is intentional. iOS keeps Keychain credentials even after an app is deleted, so removing and reinstalling StudyBell cannot be used to bypass your rules. The credentials are cleared only when you erase all content and settings on the device.</p>
+
+  <h3>The end-of-session bell did not ring</h3>
+  <ul>
+    <li>Check the notification switch in StudyBell’s Settings, and that notifications are allowed for StudyBell in iOS Settings → Notifications.</li>
+    <li>Check that Focus or Do Not Disturb is not silencing them.</li>
+    <li>Check the bell mute switch on the Home card — it silences both the start bell and the end notification sound (the notification banner still appears).</li>
+  </ul>
+
+  <h3>Safari website rules are not working</h3>
+  <ul>
+    <li>Website filtering uses a Safari content blocker that you enable once: iOS Settings → Apps → Safari → Extensions → StudyBell.</li>
+    <li>If the extension switch is grayed out, check that Screen Time → Content &amp; Privacy Restrictions → Web Content is set to Unrestricted.</li>
+    <li>Rules apply only while a session is active; when the session ends, Safari returns to normal.</li>
+  </ul>
+
+  <h3>The shield does not appear</h3>
+  <ul>
+    <li>Check that Screen Time access is enabled: iOS Settings → Screen Time, or Settings → StudyBell.</li>
+    <li>Open StudyBell once so it can refresh enforcement after a permission change or an iOS update.</li>
+    <li>Make sure the session is active — apps outside the allowed list are shielded only during study time.</li>
+  </ul>
+
+  <h3>Can my child escape by changing the clock?</h3>
+  <p>Forward clock changes are detected while a session is active, and restrictions hold until the real end time arrives. For the strongest protection, also set a Screen Time passcode on the child’s device so the system clock cannot be changed at all.</p>
+
+  <h3>What is included in Pro?</h3>
+  <ul>
+    <li>No limit on the number of allowed apps (free: 3).</li>
+    <li>Sessions from 15 minutes with 5-minute steps (free: 1–4 hours in 1-hour steps).</li>
+    <li>Up to 200 website rules (free: 3).</li>
+  </ul>
+  <p>Pro is a one-time purchase — no subscription, no account, no monthly fee — and supports Family Sharing.</p>
+
+  <h3>How do I restore purchases?</h3>
+  <p>Open the paywall (Settings → StudyBell Pro) and tap “Restore Purchases”. Make sure you are signed in with the same Apple Account used for the purchase.</p>
+
+  <h3>How do I get a refund?</h3>
+  <p>Purchases are processed by Apple. Request a refund at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a> or contact Apple Support. There is no subscription to cancel — Pro is a one-time purchase that never renews.</p>
+
+  <h3>Does StudyBell work on iPad?</h3>
+  <p>Yes. StudyBell supports both iPhone and iPad, and one purchase covers both on the same Apple Account.</p>
+
+  <h3>How do I delete my data?</h3>
+  <p>StudyBell stores everything on your device. Delete the app to remove all local data. Note that the Parent PIN credentials in the Keychain persist across reinstalls by design (see above) and are cleared when the device is erased. There is no server-side account to delete.</p>
+
+  <h2>Still stuck?</h2>
+  <p>Email <a href="mailto:hellofeedbackdesk@outlook.com">hellofeedbackdesk@outlook.com</a> with your device model, iOS version, and what you expected to happen. Screenshots are helpful, but please avoid including personal information.</p>
+
+  <footer>
+    <p>See also: <a href="privacy.html">Privacy Policy</a>. Terms of Use: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Apple Standard EULA</a>.</p>
+  </footer>
+</main>
+</body>
+</html>
